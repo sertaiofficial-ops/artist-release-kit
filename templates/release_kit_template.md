@@ -18,6 +18,8 @@
 | Estimated key | {{KEY}} |
 | Duration | {{DURATION}} |
 | Audio format | {{FORMAT}} |
+| Integrated loudness | {{LUFS}} LUFS |
+| True peak | {{TRUE_PEAK}} dBTP |
 
 ## 2. Distributor Genre Decision
 
@@ -85,6 +87,8 @@
 {{EP_POSITIONING}}
 
 ## 10. Technical and Release Notes
+
+{{LOUDNESS_NOTE}}
 
 {{TECHNICAL_NOTE}}
 
