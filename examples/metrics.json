@@ -1,0 +1,43 @@
+{
+  "file": "SERTAI-Forest_FLY.wav",
+  "sample_rate_hz": 48000,
+  "duration_seconds": 244.8,
+  "tempo_bpm": 144.23076923076923,
+  "rms_energy": 0.1328311413526535,
+  "spectral_centroid_hz": 3113.533935546875,
+  "key_candidates": [
+    {
+      "key": "A minor",
+      "score": 4.112121014285228,
+      "confidence_pct": 66
+    },
+    {
+      "key": "A major",
+      "score": 3.698225145276673,
+      "confidence_pct": 51
+    },
+    {
+      "key": "E major",
+      "score": 2.8388510352579632,
+      "confidence_pct": 51
+    },
+    {
+      "key": "G minor",
+      "score": 2.6055887757216807,
+      "confidence_pct": 51
+    },
+    {
+      "key": "E minor",
+      "score": 2.152901005060428,
+      "confidence_pct": 51
+    },
+    {
+      "key": "C# minor",
+      "score": 1.8289074666822864,
+      "confidence_pct": 51
+    }
+  ],
+  "integrated_lufs": -15.3,
+  "true_peak_dbtp": -2.51,
+  "loudness_note": "Streaming platforms typically normalize around -14 LUFS. A true-peak ceiling of -1 dBTP or lower is a common delivery target."
+}
